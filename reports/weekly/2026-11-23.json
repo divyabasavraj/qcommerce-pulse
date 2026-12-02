@@ -1,0 +1,42 @@
+{
+  "week": "2026-11-23",
+  "reviews": 11493,
+  "actions": [],
+  "summary_source": "qwen2.5:3b, fact check passed first time",
+  "summary": "This week, Blinkit quality / expiry was 1.9% against a normal 1.9% to 3.4% (better than normal), and Blinkit 1\u2605 reviews were 13.5% against a normal 13.5% to 16.0% (within expected range). No actions are needed as all metrics are within their expected ranges. Focus on improving Blinkit quality further and addressing any potential issues with BigBasket and Zepto.",
+  "facts": [
+    "11,493 reviews across the 4 apps this week.",
+    "No actions this week: nothing is worse than its expected range.",
+    "Blinkit quality / expiry was 1.9% against a normal 2.6%; outside the expected range of 1.9% to 3.4% (better than normal).",
+    "Blinkit 1\u2605 share was 13.5% against a normal 14.7%; inside the expected range of 13.5% to 16.0% (normal variation, no action).",
+    "Instamart review count was 965 against a normal 1,377; inside the expected range of 952 to 1,802 (normal variation, no action).",
+    "Follow-up on last week's action: BigBasket pricing / fees went from 7.1% to 5.4%: no clear change.",
+    "Follow-up on last week's action: Zepto app / payment bug went from 4.5% to 4.1%: no clear change."
+  ],
+  "llm_attempts": [
+    {
+      "text": "This week, Blinkit quality / expiry was 1.9% against a normal 1.9% to 3.4% (better than normal), and Blinkit 1\u2605 reviews were 13.5% against a normal 13.5% to 16.0% (within expected range). No actions are needed as all metrics are within their expected ranges. Focus on improving Blinkit quality further and addressing any potential issues with BigBasket and Zepto.",
+      "problems": []
+    }
+  ],
+  "followup": [
+    {
+      "app": "BigBasket",
+      "flagged": "pricing / fees",
+      "last week": "7.1%",
+      "this week": "5.4%",
+      "change": "-1.7 pts",
+      "result": "no clear change",
+      "inside expected range": "yes"
+    },
+    {
+      "app": "Zepto",
+      "flagged": "app / payment bug",
+      "last week": "4.5%",
+      "this week": "4.1%",
+      "change": "-0.4 pts",
+      "result": "no clear change",
+      "inside expected range": "yes"
+    }
+  ]
+}
