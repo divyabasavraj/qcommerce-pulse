@@ -1,0 +1,55 @@
+{
+  "week": "2026-11-30",
+  "reviews": 11810,
+  "actions": [
+    {
+      "app": "zepto",
+      "metric": "version:app_payment_bug",
+      "version": "26.11.4",
+      "n": 632,
+      "value": 0.06487341772151899,
+      "base_mean": 0.032397625515645435,
+      "z": 4.611192362462495,
+      "owner": "Product",
+      "strength": 4.611192362462495,
+      "todo": "look into version 26.11.4"
+    },
+    {
+      "app": "zepto",
+      "metric": "theme:app_payment_bug",
+      "kind": "share",
+      "denom": 1141,
+      "value": 0.058720420683610865,
+      "se": null,
+      "base_mean": 0.03267769429701359,
+      "expected_low": 0.01256143316457023,
+      "expected_high": 0.052793955429456946,
+      "z": 3.8838320225316263,
+      "owner": "Product",
+      "todo": "investigate crashes, login and payment failures",
+      "strength": 3.8838320225316263
+    }
+  ],
+  "summary_source": "qwen2.5:3b, fact check passed on retry",
+  "summary": "This week, Zepto version 26.11.4 had a payment bug share of 6.5% in 632 reviews, outside its expected range of 1.3% to 5.3%. Investigate Zepto version 26.11.4 immediately. Zepto showed a payment bug share of 5.9%, also outside its expected range of 1.3% to 5.3%. Investigate crashes, login, and payment failures. BigBasket and Instamart were within their expected ranges, so no immediate action is required.",
+  "facts": [
+    "11,810 reviews across the 4 apps this week.",
+    "Action 1, owner Product: Zepto version 26.11.4 had a app / payment bug share of 6.5% on its 632 reviews, against 3.2% normally for Zepto. Next step: look into version 26.11.4.",
+    "Action 2, owner Product: Zepto app / payment bug was 5.9% this week against a normal 3.3%; outside the expected range of 1.3% to 5.3% (worse than normal). Next step: investigate crashes, login and payment failures.",
+    "BigBasket app / payment bug was 1.6% against a normal 2.8%; inside the expected range of 1.5% to 4.1% (normal variation, no action).",
+    "Instamart delivery delay was 1.2% against a normal 2.4%; inside the expected range of 0.9% to 3.9% (normal variation, no action)."
+  ],
+  "llm_attempts": [
+    {
+      "text": "This week, Zepto version 26.11.4 had a payment bug share of 6.5% in 632 reviews, outside its expected range of 1.3% to 5.3%. Investigate version 26.11.4 immediately. Zepto also showed a payment bug share of 5.9%, outside its expected range of 1.3% to 5.3%. Investigate crashes, login, and payment failures. BigBasket and Instamart were within their expected ranges, so no immediate action is required.",
+      "problems": [
+        "\"26.11\" belongs to a different app than the one named in: \"Investigate version 26.11.4 immediately.\""
+      ]
+    },
+    {
+      "text": "This week, Zepto version 26.11.4 had a payment bug share of 6.5% in 632 reviews, outside its expected range of 1.3% to 5.3%. Investigate Zepto version 26.11.4 immediately. Zepto showed a payment bug share of 5.9%, also outside its expected range of 1.3% to 5.3%. Investigate crashes, login, and payment failures. BigBasket and Instamart were within their expected ranges, so no immediate action is required.",
+      "problems": []
+    }
+  ],
+  "followup": []
+}
