@@ -1,0 +1,43 @@
+{
+  "week": "2026-12-07",
+  "reviews": 11766,
+  "actions": [],
+  "summary_source": "qwen2.5:3b, fact check passed first time",
+  "summary": "This week, Blinkit other / vague was 8.0% against the expected 8.6% to 10.6%, outside its expected range (better than normal). Blinkit positive reviews were 74.6% against the expected 68.8% to 74.0%, also outside its expected range (better than normal). No other issues are outside their expected ranges. Follow up on last week's actions: Zepto app payment bug is now 1.1%, and Zepto app payment bug is now 3.4%, both significantly better.",
+  "facts": [
+    "11,766 reviews across the 4 apps this week.",
+    "No actions this week: nothing is worse than its expected range.",
+    "Blinkit other / vague was 8.0% against a normal 9.6%; outside the expected range of 8.6% to 10.6% (better than normal).",
+    "Blinkit positive reviews was 74.6% against a normal 71.4%; outside the expected range of 68.8% to 74.0% (better than normal).",
+    "BigBasket missing / wrong item was 1.1% against a normal 2.4%; inside the expected range of 1.0% to 3.9% (normal variation, no action).",
+    "Instamart delivery delay was 3.7% against a normal 2.2%; inside the expected range of 0.6% to 3.8% (normal variation, no action).",
+    "Follow-up on last week's action: Zepto version 26.11.4 app payment bug went from 6.5% to 1.1%: no longer flagged.",
+    "Follow-up on last week's action: Zepto app / payment bug went from 5.9% to 3.4%: better."
+  ],
+  "llm_attempts": [
+    {
+      "text": "This week, Blinkit other / vague was 8.0% against the expected 8.6% to 10.6%, outside its expected range (better than normal). Blinkit positive reviews were 74.6% against the expected 68.8% to 74.0%, also outside its expected range (better than normal). No other issues are outside their expected ranges. Follow up on last week's actions: Zepto app payment bug is now 1.1%, and Zepto app payment bug is now 3.4%, both significantly better.",
+      "problems": []
+    }
+  ],
+  "followup": [
+    {
+      "app": "Zepto",
+      "flagged": "version 26.11.4 app payment bug",
+      "last week": "6.5%",
+      "this week": "1.1%",
+      "result": "no longer flagged",
+      "change": NaN,
+      "inside expected range": NaN
+    },
+    {
+      "app": "Zepto",
+      "flagged": "app / payment bug",
+      "last week": "5.9%",
+      "this week": "3.4%",
+      "result": "better",
+      "change": "-2.5 pts",
+      "inside expected range": "yes"
+    }
+  ]
+}
